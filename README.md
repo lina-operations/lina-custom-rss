@@ -15,4 +15,4 @@ The intention is that you can use this tool to generate a lightweight RSS page f
 
 ## License
 
-This plugin is licensed under the GPL-2.0. For more information, see the [license file](https://www.gnu.org/licenses/gpl-2.0.html). 
+This plugin is licensed under the GPL-2.0. For more information, see the [license file](https://github.com/lina-operations/lina-custom-rss/blob/main/LICENSE). 

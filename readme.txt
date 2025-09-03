@@ -5,8 +5,8 @@ Tags: lina, rss, mercato
 Requires at least: 5.0
 Tested up to: 6.8
 Stable tag: 1.0.0
-License: GPLv2
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
+License: GNU General Public License v3.0
+License URI: https://github.com/lina-operations/lina-custom-rss/blob/main/LICENSE
 
 LINA's Custom RSS tool.
 
